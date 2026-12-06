@@ -8,7 +8,7 @@ An automated recurring task tracking, SLA alerting, and leadership escalation sy
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](LICENSE)
 
 * **Live Google Sheet Prototype:** [Open Interactive Spreadsheet](https://docs.google.com/spreadsheets/d/1aKC-86jgoBjvC1DZYsH0VZ3-mV0FREbTJoqNQeiB2HI/edit?usp=sharing)
-* **Executive Presentation Deck:** [View Slide Walkthrough (PDF)](docs/Allo_Innoware_Executive_Deck.pdf)
+* **Executive Presentation Deck:** [View Slide Walkthrough (PDF)](docs/Allo%20Innoware%20%E2%80%94%20AI%20Operations%20%26%20Recurring%20Task%20Automation%20Engine%20Presentation.pdf)
 * **Technical Documentation:** [System Architecture & SLA Design](docs/Architecture_and_SLA_Design.md) | [Tests 1–8 Walkthrough](docs/Test_Cases_Walkthrough.md)
 
 ---
@@ -34,4 +34,5 @@ flowchart LR
     TL --> MD[Manager_Dashboard<br/>Acknowledge Checkbox]
     TL -->|17:15 IST Grace| MA[Manager Email Alert]
     TL -->|+2h No Ack / +24h Open| LE[Leadership Escalation]
+    TL --> AL[(Alert_Log Audit)]
     TL --> AL[(Alert_Log Audit)]
